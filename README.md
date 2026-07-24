@@ -1,20 +1,34 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# OpenCV Image Filter Visualizer 🔍✨
 
-# Run and deploy your AI Studio app
+An interactive, real-time image processing and filter visualizer built using Python and OpenCV. Designed to test, tweak, and visualize various computer vision filters and transformations effortlessly.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/7317f5a6-ab7f-4b37-b7b9-b73776095dc4
+## 🚀 Features
 
-## Run Locally
+- **Real-Time Parameter Tuning:** Adjust kernel sizes, thresholds, and filter weights dynamically using trackbars/controls.
+- **Multiple Filter Support:**
+  - Blur & Smoothing (Gaussian, Median, Bilateral)
+  - Edge Detection (Canny, Sobel, Laplacian)
+  - Morphological Operations (Erosion, Dilation, Opening, Closing)
+  - Color Space Conversions (HSV, Grayscale, LAB)
+- **Minimalist & Clean Interface:** Focused entirely on performance and visual output clarity.
 
-**Prerequisites:**  Node.js
+---
 
+## 🛠️ Tech Stack
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- **Language:** Python 3.x
+- **Core Library:** OpenCV (`cv2`)
+- **Utilities:** NumPy
+
+---
+
+## 📦 Getting Started
+
+### Prerequisites
+
+Make sure you have Python installed on your system. Install the required dependencies using pip:
+
+```bash
+pip install opencv-python numpy
